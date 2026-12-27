@@ -48,7 +48,7 @@ import type {} from '@deepseek-ai/dsh-workspace' // ctx.workspaceRegistry type m
 import type {} from '@deepseek-ai/dsh-session' // ctx.sessions type merge
 
 export const name = 'dsh-archive-retention'
-export const inject = ['timer', 'workspaceRegistry', 'sessions']
+export const inject = ['std:timer', 'workspaceRegistry', 'sessions']
 
 /** Default sweep schedule: once a day at 04:00. */
 export const DEFAULT_SWEEP_CRON = '0 4 * * *'
